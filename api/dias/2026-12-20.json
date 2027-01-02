@@ -1,0 +1,1 @@
+{"day": "2026-12-20", "entries": [{"ts": 1797814743.0, "side": "VENDA", "chance": 0.5831621834740224, "asset": "GBP/USD", "wallets": ["B"], "status": "perdeu", "profit": -10.0}, {"ts": 1797821403.0, "side": "COMPRA", "chance": 0.5810926868349657, "asset": "GBP/USD", "wallets": ["B", "C"], "status": "ganhou", "profit": 17.8}]}
